@@ -864,6 +864,7 @@ Tooling is where agents cross from text into action. MCP is becoming a standard 
 - **Why it stands out:** Python application framework for MCP servers, clients, and interactive apps, with generated schemas, validation, authentication integrations, and transport/protocol lifecycle handling.
 - **Best for:** Python teams building custom agent tools and MCP applications; compare mcp-agent when the missing layer is agent orchestration rather than server authoring.
 - **Migration note:** the [FastMCP 4 upgrade guide](https://gofastmcp.com/getting-started/upgrading/from-fastmcp-3) documents an MCP Python SDK v2 rebuild, higher dependency floors, and an `httpx2` migration that also changes exception types. Background tools require the tasks extension; server-initiated elicitation requires legacy connections or a rewrite for the modern protocol. Test these paths before upgrading existing servers. Last checked: 2026-09-30.
+- **Security note:** the [OAuthProxy advisory](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-78c8-3jhx-5mg7) affects versions 2.13.0–4.2.3, including the default disk-backed token store: concurrent requests can redeem one authorization code more than once. Upgrade affected deployments to a patched release (4.2.4 fixes this issue); do not assume the race requires Redis or multiple replicas. Last checked: 2026-11-29.
 
 ### mcp-agent
 - **Link:** https://github.com/lastmile-ai/mcp-agent
@@ -1089,7 +1090,7 @@ Read every score as a result for a specific **benchmark release + agent harness 
 - **Link:** https://github.com/eval-sys/mcpmark
 - **Why it stands out:** stress-tests agents against real MCP environments for Notion, GitHub, files, Postgres, and Playwright, with version-pinned dependencies, stabilized verifiers, isolated sandboxes, and reproducible reports.
 - **Best for:** comparing model-and-harness reliability on long-horizon tool work instead of synthetic function-calling alone.
-- **Evidence:** the ICLR 2026 benchmark covers 127 tasks across five MCP environments; its Verified release supersedes earlier, non-comparable task versions. Last checked: 2026-08-15.
+- **Score caveat:** the [Verified leaderboard](https://mcpmark.ai/leaderboard/verified) reports single-run Pass@1, not repeated-run reliability; Pass@4 and Pass^4 do not apply. Some entries publish scores without per-task results or trajectories. Inspect artifact availability and recorded-run exceptions before comparing systems, and keep Verified results separate from earlier task versions. Last checked: 2026-11-29.
 
 ### MCP-Atlas
 - **Link:** https://github.com/scaleapi/mcp-atlas
