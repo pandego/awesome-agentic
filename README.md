@@ -184,8 +184,9 @@ These are the strongest starting points when you need a general builder stack, n
 
 ### VoltAgent
 - **Link:** https://github.com/VoltAgent/voltagent
-- **Why it stands out:** modern TypeScript-first framework ergonomics for building agent applications quickly.
-- **Best for:** teams that want a developer-friendly TypeScript stack.
+- **Why it stands out:** TypeScript framework combining typed tools, MCP, memory, supervisor/subagent coordination, and multi-step workflows, with a separate VoltOps console for observability, evals, and operations.
+- **Best for:** TypeScript teams that want code-first agents and approval-driven workflows alongside an integrated operations surface; compare Mastra for another full-stack TypeScript option.
+- **Recovery note:** the [workflow guide](https://github.com/VoltAgent/voltagent/blob/main/website/docs/workflows/overview.md#workflow-history--observability) marks workflows as preview and defaults to non-persistent memory. Configure persistent workflow storage and wire the [restart APIs](https://github.com/VoltAgent/voltagent/blob/main/website/docs/workflows/suspend-resume.md#restart--crash-recovery) into recovery for interrupted `running` executions. Resuming a suspended step reruns it from the start; external effects may also precede a crash. Make writes idempotent and test process restart, not just pause/resume. Last checked: 2026-11-30.
 
 ### DSPy
 - **Link:** https://github.com/stanfordnlp/dspy
