@@ -689,6 +689,7 @@ This is distinct from generic agent memory. A memory system remembers. A Persona
 - **Link:** https://github.com/open-jarvis/OpenJarvis
 - **Why it stands out:** Stanford-backed local-first personal AI framework that treats on-device agents, energy/latency/cost-aware evals, and local trace learning as first-class primitives.
 - **Best for:** builders who want personal AI to run on the user's device by default, with cloud calls as an exception rather than the architecture.
+- **Privacy note:** the [streaming guardrails guide](https://github.com/open-jarvis/OpenJarvis/blob/main/docs/user-guide/security.md#streaming) distinguishes input enforcement from output alerts: with input scanning enabled, `GuardrailsEngine.stream()` and `stream_full()` apply the configured policy before inference, but deliver output unchanged in every mode and scan it only after completion. `BLOCK` and `REDACT` therefore do not prevent streamed-output disclosure. Use non-streaming `generate()` with output scanning and `REDACT` to sanitize detected matches before returning content; test scanner coverage rather than treating guardrails as a complete privacy boundary. Last checked: 2026-12-01.
 
 ### Personal OS
 - **Link:** https://github.com/pandego/personal-os
