@@ -82,7 +82,7 @@ Fast recommendations if you do not want to read everything first.
 - **Best first-party agent SDKs to compare first:** [OpenAI Agents Python SDK](https://github.com/openai/openai-agents-python) for lightweight Python, [Strands Agents](https://github.com/strands-agents/harness-sdk) for model-agnostic Python and TypeScript, [Vercel AI SDK](https://github.com/vercel/ai) for TypeScript agents plus streaming UI
 - **Best role-based multi-agent framework:** [CrewAI](https://github.com/crewAIInc/crewAI), with Flows for explicit production control and Crews for delegated collaboration
 - **Best eval-driven optimizer for prompts and agent systems:** [GEPA](https://github.com/gepa-ai/gepa) for trace-reflective search over prompts, tool descriptions, RAG pipelines, and other measurable text parameters
-- **Best realtime voice/multimodal frameworks by architecture:** [LiveKit Agents](https://github.com/livekit/agents) for integrated WebRTC and telephony, [Pipecat](https://github.com/pipecat-ai/pipecat) for composable Python pipelines and agent coordination, [TEN Framework](https://github.com/TEN-framework/ten-framework) for graph-based, cross-language composition
+- **Best realtime voice/multimodal frameworks by architecture:** [LiveKit Agents](https://github.com/livekit/agents) for integrated WebRTC and telephony, [Pipecat](https://github.com/pipecat-ai/pipecat) for composable Python pipelines and agent coordination, [TEN Framework](#ten-framework) for graph-based, cross-language composition subject to its deployment restrictions
 - **Best local/open-model voice-agent pipeline:** [Hugging Face Speech-to-Speech](https://github.com/huggingface/speech-to-speech) for a self-hostable VAD → STT → LLM → TTS stack with a tested core Realtime protocol subset; explicitly choose a local LLM backend for offline use
 - **Best terminal coding agents to compare first:** [Claude Code](https://github.com/anthropics/claude-code), [Codex CLI](https://github.com/openai/codex), [GitHub Copilot CLI](https://github.com/github/copilot-cli), [Antigravity CLI / Gemini CLI](#antigravity-cli--gemini-cli) (check account eligibility), [Qwen Code](https://github.com/QwenLM/qwen-code), [Aider](https://github.com/Aider-AI/aider), [OpenCode](https://github.com/anomalyco/opencode), [Pi](https://github.com/earendil-works/pi)
 - **Best coding-agent session manager:** [Agent of Empires](https://github.com/agent-of-empires/agent-of-empires) for parallel persistent sessions, agent-aware status, worktrees, optional container isolation, and TUI/web/mobile control
@@ -218,6 +218,7 @@ These are the strongest starting points when you need a general builder stack, n
 - **Link:** https://github.com/TEN-framework/ten-framework
 - **Why it stands out:** active polyglot realtime framework with graph-based multimodal composition, RTC and WebSocket transports, SIP, hardware examples, VAD, turn detection, and visual tooling in one ecosystem.
 - **Best for:** teams that want a lower-level, cross-language voice-agent runtime rather than a Python-only orchestration layer.
+- **License note:** the [root license](https://github.com/TEN-framework/ten-framework/blob/main/LICENSE) adds restrictions to Apache-2.0, including prohibitions on hosting the framework or derivatives on end-user devices and deployments that compete with, or enable competition with, Agora. Do not treat the whole framework as plain Apache-2.0. The [repository's license section](https://github.com/TEN-framework/ten-framework#license) separately identifies `packages` components as Apache-2.0; check each component's license and obtain deployment-specific review before choosing TEN for embedded products or third-party agent platforms. Last checked: 2026-12-03.
 
 ### Hugging Face Speech-to-Speech
 - **Link:** https://github.com/huggingface/speech-to-speech
@@ -277,7 +278,7 @@ These are better read as execution harnesses and coding-agent products than as g
 - **Want a model-agnostic Python and TypeScript SDK:** look at **Strands Agents**.
 - **Want TypeScript agents and streaming UI in one SDK:** look at **Vercel AI SDK**.
 - **Want cross-language enterprise posture:** look at **Microsoft Agent Framework**.
-- **Need integrated realtime media and telephony:** start with **LiveKit Agents**; compare **Pipecat** for composable Python pipelines and **TEN Framework** for cross-language graphs.
+- **Need integrated realtime media and telephony:** start with **LiveKit Agents**; compare **Pipecat** for composable Python pipelines and **TEN Framework** for cross-language graphs, subject to its license restrictions.
 - **Want a more opinionated harness on top of LangGraph:** look at **Deep Agents**.
 - **Need role-based teams inside controlled business workflows:** look at **CrewAI**, starting with a Flow around focused Crews.
 - **Want a full-stack TypeScript agent framework:** start with **Mastra**; compare **VoltAgent** for its broader agent-engineering platform posture.
@@ -1117,7 +1118,7 @@ Read every score as a result for a specific **benchmark release + agent harness 
 - **Link:** https://github.com/livekit/eot-bench
 - **Why it stands out:** open end-of-turn evaluation with real human-to-agent turns in 14 languages, causal pause-level scoring, and public prediction artifacts that expose premature-cutoff versus endpointing-delay trade-offs.
 - **Best for:** choosing a turn detector and operating threshold for a voice pipeline; pair it with τ-voice for grounded task completion rather than treating endpointing as whole-agent quality.
-- **Scope note:** LiveKit-maintained, not an independent vendor ranking. Reported latency measures waiting after a true turn ending, not model inference time or end-to-end response latency; pin the dataset, adapter, language, and policy settings. Last checked: 2026-10-17.
+- **Scope note:** LiveKit-maintained, not an independent vendor ranking. The [v1.1 dataset and results](https://github.com/livekit/eot-bench#the-dataset-real-conversations-14-languages) add accented-English and short-reply cohorts; published English scores pool these with the original general cohort. Inspect per-cohort results and keep dataset revisions matched rather than reading a changed task mix as model improvement. Reported latency is endpointing delay, not inference time or end-to-end response latency; pin the dataset, adapter, language, and policy settings. Last checked: 2026-12-03.
 
 ### Pipecat STT Benchmark
 - **Link:** https://github.com/pipecat-ai/stt-benchmark
