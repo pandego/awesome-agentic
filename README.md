@@ -260,7 +260,8 @@ These are better read as execution harnesses and coding-agent products than as g
 ### SWE-agent
 - **Link:** https://github.com/SWE-agent/SWE-agent
 - **Why it stands out:** turns GitHub issues into attempted patches and is tightly connected to coding-agent benchmark culture.
-- **Best for:** builders researching autonomous issue resolution and SWE-bench-style workflows.
+- **Best for:** reproducing legacy issue-resolution research or extending existing SWE-agent configurations, not the default for a new coding-agent baseline.
+- **Maintenance note:** the [maintainers' notice](https://github.com/SWE-agent/SWE-agent#readme) says mini-SWE-agent has superseded SWE-agent and receives most current development effort. Start new baseline work with [mini-SWE-agent](#mini-swe-agent); retain SWE-agent when its existing configuration and research behavior are required. Last checked: 2026-12-07.
 
 ### Pi
 - **Link:** https://github.com/earendil-works/pi
@@ -386,7 +387,7 @@ These products and systems try to own larger chunks of software work, not just a
 ### SWE-agent
 - **Link:** https://github.com/SWE-agent/SWE-agent
 - **Why it stands out:** benchmark-adjacent system for taking GitHub issues and attempting fixes.
-- **Best for:** research and practical experiments around autonomous issue resolution.
+- **Best for:** legacy autonomous issue-resolution experiments; the maintainers recommend [mini-SWE-agent](#mini-swe-agent) for new work (see [maintenance note](#swe-agent)).
 
 ### App builders
 
@@ -1055,6 +1056,8 @@ Read every score as a result for a specific **benchmark release + agent harness 
 - **Link:** https://github.com/SWE-agent/mini-swe-agent
 - **Why it stands out:** Princeton and Stanford's radically small bash-only coding agent pairs an inspectable linear loop with a reported 74%+ SWE-bench Verified score and active v2 releases.
 - **Best for:** reproducible coding-agent baselines, model comparisons, fine-tuning, and builders who want to understand the whole scaffold before extending it.
+
+**Harness-efficiency research companion:** [HarnessTax](https://arxiv.org/abs/2612.05657) compares Claude Code, Codex, and Pi with fixed models across SWE-bench Lite and Terminal-Bench variants, with [public traces and run conditions](https://huggingface.co/datasets/melissapan/harnesstax). Use it to inspect prompt, tool-definition, context, and delegation costs alongside task success rather than assume a richer harness pays for itself. Its December 2026 preprint uses benchmark subsets and older releases, including Terminal-Bench 4.0, not current 4.1 scores; API-format translation loses image/reasoning content in some conditions. Pin harness, model, task split, budget, caching, and adapter. It does not evaluate interactive UX or safety, and statistically undetected success differences do not establish equivalence. Last checked: 2026-12-07.
 
 ### OSWorld 2.1
 - **Link:** https://github.com/xlang-ai/OSWorld-V2
