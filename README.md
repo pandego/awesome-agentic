@@ -1146,6 +1146,8 @@ Read every score as a result for a specific **benchmark release + agent harness 
 
 **Execution-correctness companion:** [AppWorld](https://github.com/StonyBrookNLP/appworld) checks task completion and unintended database changes with state-based tests across simulated everyday apps. Pair it with π-Bench to distinguish executing requested work correctly from anticipating needs; neither validates live-service or GUI reliability. Keep test ground truth hidden from the agent, pin code/data versions and task splits, and disclose checkpoint rollback: the official guide warns that agents allowed to rewind world state are not comparable with agents that cannot. Last checked: 2026-11-02.
 
+**Shared-desktop correctness companion:** [ShellOrScreen](https://github.com/fbj2333/ShellOrScreen) tests whether an assistant infers unstated context and completes delegated work without disrupting the user's ongoing activity, using shell and screen actions across 207 tasks from 61 templates. Pair it with π-Bench and AppWorld when unsaved edits, screen sharing, or background jobs change what counts as success. The [December 2026 preprint](https://arxiv.org/abs/2612.04217) uses constructed Ubuntu situations and programmatic checks of outputs, state, events, and replies; its main scores use one run per model/task, not repeated-run reliability or a PersonalOS product comparison. Live evaluation requires an x86-64 Linux/KVM host and a separate runtime bundle. Pin tasks, runtime, grader, model, and budget; keep hint-assisted subset results separate from unguided full-suite scores. Last checked: 2026-12-08.
+
 Evaluation axes for coding agents:
 
 - task completion rate
