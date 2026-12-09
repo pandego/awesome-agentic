@@ -345,6 +345,12 @@ These are the terminal-first harnesses and products serious builders use to exec
 - **Best for:** Linux and macOS builders running Claude Code, Codex CLI, Gemini CLI, OpenCode, Pi, Copilot CLI, or Droid in parallel; native Windows requires WSL2.
 - **Evidence:** MIT-licensed, 3.2k+ GitHub stars, active v1.16 releases, and community maintenance with support from Mozilla.ai. Last checked: 2026-09-11.
 
+### ProPR
+- **Link:** https://github.com/integry/propr
+- **Why it stands out:** Self-hosted GitHub task runner that turns labeled issues into reviewable pull requests, running Claude Code, Codex, OpenCode, and Mistral Vibe in parallel with a Docker container and Git worktree per task.
+- **Best for:** Teams that want issue-to-PR automation on infrastructure they control, using their own AI subscriptions or API keys.
+- **Evidence:** Apache-2.0 source and the [official isolation documentation](https://docs.propr.dev/docs/features/execution-safety). Last checked: 2026-12-09.
+
 ### Agentic IDEs
 
 These are product surfaces where the editor becomes the agentic workspace.
