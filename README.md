@@ -816,6 +816,7 @@ Agents need to browse, click, extract, fill forms, and operate websites and desk
 - **Why it stands out:** MIT-licensed TypeScript, Python, and Go browser SDK combining Playwright-style page/locator control with natural-language actions, element discovery, and schema-validated extraction.
 - **Best for:** teams mixing explicit browser code with AI-assisted steps inside an existing agent or workflow rather than adopting a complete browser-agent loop.
 - **Deployment note:** local Chrome is supported; the official README documents managed Model Gateway routing and server-side action caching on the Browserbase path, not as guarantees of a local run. Last checked: 2026-09-20.
+- **Migration note:** the [v4 upgrade guide](https://github.com/browserbase/stagehand/blob/main/packages/docs/v4/migrations/v3.mdx) removes `agent()` without a one-for-one replacement: supply a script or your own tool-calling loop. Browser creation is separate, primitives return `{ data, metadata }`, and `stagehand.close()` no longer closes the browser; close both explicitly. Local caching options are removed in favor of Browserbase server-side caching. Audit retry behavior too: a failed `act()` may already have changed state, so blindly retrying can duplicate effects. Validate orchestration, result handling, and cleanup, not just imports. Last checked: 2026-12-09.
 
 ### Browserbase
 - **Link:** https://www.browserbase.com/
@@ -1075,6 +1076,8 @@ Read every score as a result for a specific **benchmark release + agent harness 
 - **Why it stands out:** audited, version-controlled 812-task WebArena release with deterministic scoring, offline re-evaluation of captured traces, reproducible site containers, and a 258-task hard subset.
 - **Best for:** comparing browser agents on realistic multi-site workflows without relying on brittle live-web targets or LLM-as-a-judge scoring.
 - **Evaluation note:** the [official evaluator guide](https://github.com/ServiceNow/webarena-verified/blob/main/docs/evaluation/index.md) requires a structured final response for every task, with network-event checks depending on the operation; retrieval tasks may have none. Offline scoring reuses captured traces, not a replacement for website environments during agent execution. Last checked: 2026-10-08.
+
+**Multimodal breadth companion:** [WebArena-Pro](https://github.com/McGill-NLP/webarena-pro) adds 400 tasks (100 dev / 300 test) across 20 self-hosted websites, with multimodal interactions and BrowserGym/AgentLab, Harbor, and MCP integration paths. Compare it with WebArena-Verified when broader application and media coverage matters, not as a directly comparable score. Its [tiered evaluator](https://github.com/McGill-NLP/webarena-pro/blob/main/docs/source/evaluators.md) combines backend checks, browser evidence, and LLM judgment; packaged tasks award partial credit, while the [leaderboard](https://webarena-pro.github.io/#leaderboard) counts success only at full reward. Inspect judge fallbacks and unavailable evidence rather than calling scoring deterministic-only. Pin tasks, website images, evaluator, judge, and step budget. Research companion, not proof of live-site reliability. Last checked: 2026-12-09.
 
 ### BrowserGym
 - **Link:** https://github.com/ServiceNow/BrowserGym
