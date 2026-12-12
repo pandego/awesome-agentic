@@ -82,7 +82,7 @@ Fast recommendations if you do not want to read everything first.
 - **Best first-party agent SDKs to compare first:** [OpenAI Agents Python SDK](https://github.com/openai/openai-agents-python) for lightweight Python, [Strands Agents](https://github.com/strands-agents/harness-sdk) for model-agnostic Python and TypeScript, [Vercel AI SDK](https://github.com/vercel/ai) for TypeScript agents plus streaming UI
 - **Best role-based multi-agent framework:** [CrewAI](https://github.com/crewAIInc/crewAI), with Flows for explicit production control and Crews for delegated collaboration
 - **Best eval-driven optimizer for prompts and agent systems:** [GEPA](https://github.com/gepa-ai/gepa) for trace-reflective search over prompts, tool descriptions, RAG pipelines, and other measurable text parameters
-- **Best realtime voice/multimodal frameworks by architecture:** [LiveKit Agents](https://github.com/livekit/agents) for integrated WebRTC and telephony, [Pipecat](https://github.com/pipecat-ai/pipecat) for composable Python pipelines and agent coordination, [TEN Framework](https://github.com/TEN-framework/ten-framework) for graph-based, cross-language composition
+- **Best realtime voice/multimodal frameworks by architecture:** [LiveKit Agents](https://github.com/livekit/agents) for integrated WebRTC and telephony, [Pipecat](https://github.com/pipecat-ai/pipecat) for composable Python pipelines and agent coordination, [TEN Framework](#ten-framework) for graph-based, cross-language composition subject to its deployment restrictions
 - **Best local/open-model voice-agent pipeline:** [Hugging Face Speech-to-Speech](https://github.com/huggingface/speech-to-speech) for a self-hostable VAD → STT → LLM → TTS stack with a tested core Realtime protocol subset; explicitly choose a local LLM backend for offline use
 - **Best terminal coding agents to compare first:** [Claude Code](https://github.com/anthropics/claude-code), [Codex CLI](https://github.com/openai/codex), [GitHub Copilot CLI](https://github.com/github/copilot-cli), [Antigravity CLI / Gemini CLI](#antigravity-cli--gemini-cli) (check account eligibility), [Qwen Code](https://github.com/QwenLM/qwen-code), [Aider](https://github.com/Aider-AI/aider), [OpenCode](https://github.com/anomalyco/opencode), [Pi](https://github.com/earendil-works/pi)
 - **Best coding-agent session manager:** [Agent of Empires](https://github.com/agent-of-empires/agent-of-empires) for parallel persistent sessions, agent-aware status, worktrees, optional container isolation, and TUI/web/mobile control
@@ -102,12 +102,12 @@ Fast recommendations if you do not want to read everything first.
 - **Best MCP tool-use benchmarks to track:** [MCPMark Verified](https://github.com/eval-sys/mcpmark) for verified state-changing workflows, [MCP-Atlas](https://github.com/scaleapi/mcp-atlas) for cross-server tool discovery and answer synthesis with distractor tools
 - **Best agent-native project/task layer:** [Backlog.md](https://github.com/MrLesk/Backlog.md)
 - **Best sandbox/runtime layers to compare first:** [NVIDIA OpenShell](https://github.com/NVIDIA/openshell), [E2B](https://github.com/e2b-dev/E2B), [Daytona](https://github.com/daytona) (private core; see maintenance note), [Fly.io Sprites](https://fly.io/sprites/), [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox), [Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox), [Modal](https://modal.com/docs/guide/sandbox)
-- **Best coding/terminal benchmarks to track:** [Artificial Analysis Coding Agent Index](https://artificialanalysis.ai/agents/coding-agents) for harness, cost, and runtime comparisons, [Terminal-Bench 4.0](https://www.tbench.ai/) for resource-calibrated frontier terminal work (budget for GPU tasks), [Long-Horizon Terminal-Bench](https://github.com/zli12321/LHTB) for sustained hundred-step work, [SWE-bench](https://www.swebench.com/) for the canonical issue-resolution harness, [ProgramBench](https://github.com/facebookresearch/ProgramBench) for building whole programs from scratch, and [mini-SWE-agent](https://github.com/SWE-agent/mini-swe-agent) as a minimal reproducible baseline
+- **Best coding/terminal benchmarks to track:** [Artificial Analysis Coding Agent Index](https://artificialanalysis.ai/agents/coding-agents) for harness, cost, and runtime comparisons, [Terminal-Bench 4.1](https://www.tbench.ai/) for frontier terminal work with hardened verifiers (full GPU-capable suite or separate CPU-only subset), [Long-Horizon Terminal-Bench](https://github.com/zli12321/LHTB) for sustained hundred-step work, [SWE-bench](https://www.swebench.com/) for the canonical issue-resolution harness, [ProgramBench](https://github.com/facebookresearch/ProgramBench) for building whole programs from scratch, and [mini-SWE-agent](https://github.com/SWE-agent/mini-swe-agent) as a minimal reproducible baseline
 - **Best broader agent benchmarks to track:** [HAL](https://hal.cs.princeton.edu/) for historical traces and scoped reliability evaluation (see cost caveat), [WebArena-Verified](https://github.com/ServiceNow/webarena-verified) for reproducible browser workflows, [WebBench](https://github.com/Halluminate/WebBench) for live-web read/write tasks and infrastructure failures, [OSWorld 2.1](https://github.com/xlang-ai/OSWorld-V2) and [Windows Agent Arena](https://github.com/microsoft/WindowsAgentArena) for real computer-use tasks, [BrowserGym](https://github.com/ServiceNow/BrowserGym) for web-agent benchmark harnesses, [τ-bench](https://taubench.com/) for tool-agent-user workflows, [TRAIL](https://github.com/patronus-ai/trail-benchmark) for debugging long agent traces
 - **Best realtime voice evaluation starting points:** [Artificial Analysis Speech to Speech Index](https://artificialanalysis.ai/speech-to-speech) for model reasoning, task completion, and human preference; [eot-bench](https://github.com/livekit/eot-bench) for endpointing delay versus premature cutoffs; [Pipecat STT Benchmark](https://github.com/pipecat-ai/stt-benchmark) for transcription accuracy versus final-transcript latency. Inspect conversational dynamics, inference latency, and cost separately
 - **Best eval/observability stack to compare first:** [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai), [MLflow](https://github.com/mlflow/mlflow), [Langfuse](https://github.com/langfuse/langfuse), [Phoenix](https://github.com/Arize-ai/phoenix), [Opik](https://github.com/comet-ml/opik), [Laminar](https://github.com/lmnr-ai/lmnr), [DeepEval](https://github.com/confident-ai/deepeval), [Promptfoo](https://github.com/promptfoo/promptfoo), [Ragas](https://github.com/vibrantlabsai/ragas)
 - **Best portable agent telemetry layers:** [OpenInference](https://github.com/Arize-ai/openinference) for cross-language agent/RAG instrumentation, [OpenLLMetry](https://github.com/traceloop/openllmetry) for Python-first auto-instrumentation into existing OpenTelemetry backends
-- **Best agent security, governance, and red-team starting points:** [OWASP Top 10 for Agentic Applications (2026)](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/), [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit), [AgentDojo](https://github.com/ethz-spylab/agentdojo), [OS-Harm](https://github.com/tml-epfl/os-harm), [DecodingTrust-Agent](https://github.com/AI-secure/DecodingTrust-Agent), [MCP Security Bench](https://github.com/dongsenzhang/MSB), [AgentDoG](https://github.com/AI45Lab/AgentDoG), [Snyk Agent Scan](https://github.com/snyk/agent-scan), [DeepTeam](https://github.com/confident-ai/deepteam), [Promptfoo](https://github.com/promptfoo/promptfoo), [PyRIT](https://github.com/microsoft/PyRIT), [garak](https://github.com/NVIDIA/garak)
+- **Best agent security, governance, and red-team starting points:** [OWASP Top 10 for Agentic Applications (2026)](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/), [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit), [AgentDojo](https://github.com/ethz-spylab/agentdojo), [OS-Harm](https://github.com/tml-epfl/os-harm), [DecodingTrust-Agent](https://github.com/AI-secure/DecodingTrust-Agent-Platform), [MCP Security Bench](https://github.com/dongsenzhang/MSB), [AgentDoG](https://github.com/AI45Lab/AgentDoG), [Snyk Agent Scan](https://github.com/snyk/agent-scan), [DeepEval red teaming (formerly DeepTeam)](https://deepeval.com/docs/red-teaming-introduction), [Promptfoo](https://github.com/promptfoo/promptfoo), [PyRIT](https://github.com/microsoft/PyRIT), [garak](https://github.com/NVIDIA/garak)
 
 ---
 
@@ -184,8 +184,9 @@ These are the strongest starting points when you need a general builder stack, n
 
 ### VoltAgent
 - **Link:** https://github.com/VoltAgent/voltagent
-- **Why it stands out:** modern TypeScript-first framework ergonomics for building agent applications quickly.
-- **Best for:** teams that want a developer-friendly TypeScript stack.
+- **Why it stands out:** TypeScript framework combining typed tools, MCP, memory, supervisor/subagent coordination, and multi-step workflows, with a separate VoltOps console for observability, evals, and operations.
+- **Best for:** TypeScript teams that want code-first agents and approval-driven workflows alongside an integrated operations surface; compare Mastra for another full-stack TypeScript option.
+- **Recovery note:** the [workflow guide](https://github.com/VoltAgent/voltagent/blob/main/website/docs/workflows/overview.md#workflow-history--observability) marks workflows as preview and defaults to non-persistent memory. Configure persistent workflow storage and wire the [restart APIs](https://github.com/VoltAgent/voltagent/blob/main/website/docs/workflows/suspend-resume.md#restart--crash-recovery) into recovery for interrupted `running` executions. Resuming a suspended step reruns it from the start; external effects may also precede a crash. Make writes idempotent and test process restart, not just pause/resume. Last checked: 2026-11-30.
 
 ### DSPy
 - **Link:** https://github.com/stanfordnlp/dspy
@@ -211,11 +212,13 @@ These are the strongest starting points when you need a general builder stack, n
 - **Link:** https://github.com/pipecat-ai/pipecat
 - **Why it stands out:** Python framework that composes speech, models, tools, and transports into pipelines, with built-in Flows for structured conversations and multi-agent handoff, parallel fan-out, and sidecar workers over a shared bus.
 - **Best for:** teams that want fine-grained pipeline and conversation control across local or distributed agents; compare LiveKit Agents when integrated media infrastructure and session operations are the stronger requirement. Last checked: 2026-10-03.
+- **Testing note:** built-in [Pipecat Evals](https://docs.pipecat.ai/pipecat/evals/overview) supports scripted tool/argument assertions and goal-driven simulated callers against the real agent. Text mode skips STT/TTS; audio mode exercises the speech pipeline but judges transcribed output, not audio quality itself. The [evaluation lifecycle guide](https://docs.pipecat.ai/pipecat/evals/lifecycle) calls for separate deployed-transport, load, audio-signal, and execution-state checks. Use local evals as regression gates, not proof of telephony reliability or completed downstream actions. Last checked: 2026-11-19.
 
 ### TEN Framework
 - **Link:** https://github.com/TEN-framework/ten-framework
 - **Why it stands out:** active polyglot realtime framework with graph-based multimodal composition, RTC and WebSocket transports, SIP, hardware examples, VAD, turn detection, and visual tooling in one ecosystem.
 - **Best for:** teams that want a lower-level, cross-language voice-agent runtime rather than a Python-only orchestration layer.
+- **License note:** the [root license](https://github.com/TEN-framework/ten-framework/blob/main/LICENSE) adds restrictions to Apache-2.0, including prohibitions on hosting the framework or derivatives on end-user devices and deployments that compete with, or enable competition with, Agora. Do not treat the whole framework as plain Apache-2.0. The [repository's license section](https://github.com/TEN-framework/ten-framework#license) separately identifies `packages` components as Apache-2.0; check each component's license and obtain deployment-specific review before choosing TEN for embedded products or third-party agent platforms. Last checked: 2026-12-03.
 
 ### Hugging Face Speech-to-Speech
 - **Link:** https://github.com/huggingface/speech-to-speech
@@ -257,7 +260,8 @@ These are better read as execution harnesses and coding-agent products than as g
 ### SWE-agent
 - **Link:** https://github.com/SWE-agent/SWE-agent
 - **Why it stands out:** turns GitHub issues into attempted patches and is tightly connected to coding-agent benchmark culture.
-- **Best for:** builders researching autonomous issue resolution and SWE-bench-style workflows.
+- **Best for:** reproducing legacy issue-resolution research or extending existing SWE-agent configurations, not the default for a new coding-agent baseline.
+- **Maintenance note:** the [maintainers' notice](https://github.com/SWE-agent/SWE-agent#readme) says mini-SWE-agent has superseded SWE-agent and receives most current development effort. Start new baseline work with [mini-SWE-agent](#mini-swe-agent); retain SWE-agent when its existing configuration and research behavior are required. Last checked: 2026-12-07.
 
 ### Pi
 - **Link:** https://github.com/earendil-works/pi
@@ -275,7 +279,7 @@ These are better read as execution harnesses and coding-agent products than as g
 - **Want a model-agnostic Python and TypeScript SDK:** look at **Strands Agents**.
 - **Want TypeScript agents and streaming UI in one SDK:** look at **Vercel AI SDK**.
 - **Want cross-language enterprise posture:** look at **Microsoft Agent Framework**.
-- **Need integrated realtime media and telephony:** start with **LiveKit Agents**; compare **Pipecat** for composable Python pipelines and **TEN Framework** for cross-language graphs.
+- **Need integrated realtime media and telephony:** start with **LiveKit Agents**; compare **Pipecat** for composable Python pipelines and **TEN Framework** for cross-language graphs, subject to its license restrictions.
 - **Want a more opinionated harness on top of LangGraph:** look at **Deep Agents**.
 - **Need role-based teams inside controlled business workflows:** look at **CrewAI**, starting with a Flow around focused Crews.
 - **Want a full-stack TypeScript agent framework:** start with **Mastra**; compare **VoltAgent** for its broader agent-engineering platform posture.
@@ -383,7 +387,7 @@ These products and systems try to own larger chunks of software work, not just a
 ### SWE-agent
 - **Link:** https://github.com/SWE-agent/SWE-agent
 - **Why it stands out:** benchmark-adjacent system for taking GitHub issues and attempting fixes.
-- **Best for:** research and practical experiments around autonomous issue resolution.
+- **Best for:** legacy autonomous issue-resolution experiments; the maintainers recommend [mini-SWE-agent](#mini-swe-agent) for new work (see [maintenance note](#swe-agent)).
 
 ### App builders
 
@@ -431,7 +435,7 @@ Curated list of practical Retrieval-Augmented Generation systems, infrastructure
 ### RAG infrastructure and frameworks
 
 - **LlamaIndex** - https://github.com/run-llama/llama_index - document agent, indexing, OCR, retrieval, and data framework for context-heavy LLM applications.
-- **Haystack** - https://github.com/deepset-ai/haystack - modular LLM orchestration framework with mature retrieval pipelines, routing, and evaluation building blocks.
+- **Haystack** - https://github.com/deepset-ai/haystack - modular LLM orchestration framework with mature retrieval pipelines, routing, and evaluation building blocks. Its [3.0 migration guide](https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md) merges `AsyncPipeline` into `Pipeline`, but `run()` remains sequential; use `run_async()` to preserve concurrent execution and avoid blocking an async server. Auto-generated `Document.id` values change for documents with non-empty metadata: preserve previous IDs explicitly or migrate existing indexes before re-ingestion. Test concurrency and deduplication, not just imports. Last checked: 2026-11-26.
 - **Pathway** - https://github.com/pathwaycom/pathway - real-time data pipeline framework commonly used for continuously updating RAG ingestion and retrieval stacks.
 - **OpenViking** - https://github.com/volcengine/OpenViking - agent-native context database unifying resources, memories, and skills in a virtual filesystem with tiered loading and session-memory extraction; AGPL-3.0 and still pre-1.0. The [authentication guide](https://github.com/volcengine/OpenViking/blob/main/docs/en/guides/04-authentication.md) distinguishes unauthenticated, loopback-only development from authenticated deployments. In API-key mode, use account-bound user/admin keys for tenant data; the root key manages deployment administration, not memory access. Last checked: 2026-10-21.
 - **LangChain** - https://github.com/langchain-ai/langchain - broad LLM application framework with retrieval, tools, integrations, and agent ecosystem gravity.
@@ -506,11 +510,13 @@ Agents that operate businesses eventually hit messy PDFs, scans, tables, slides,
 - **Best for:** fast local document-to-context ingestion and routing before heavier parsing; Office inputs require LibreOffice conversion, and heuristic Markdown is not a substitute for complex chart or layout understanding.
 - **Deployment note:** the [OCR setup](https://github.com/run-llama/liteparse#ocr-setup) requires pre-downloaded Tesseract language data for offline use; optional HTTP OCR sends images to the configured endpoint. Its [benchmark comparisons](https://github.com/run-llama/liteparse#benchmarks) are maintainer-run against selected local converters, not an independent ranking against full VLM pipelines. Last checked: 2026-10-14.
 
+**OCR review-routing companion:** [MiniCPM-OCR Jev](https://github.com/OpenBMB/MiniCPM-OCR/blob/main/docs/minicpm_ocr_jev_en.md) is an Apache-2.0, 2B model that scores existing text, formula, and table regions against their source images, supporting human-review routing and selection among parser candidates. Its maintainer-run JevOCRBench reports discrimination (AUROC), not guaranteed acceptance accuracy. Calibrate thresholds on labelled target documents and revalidate after parser changes; compare candidates from the same crop and accept scores only when `verdict` is `scored`. It judges supplied regions, not whole-document completeness. Last checked: 2026-11-17.
+
 ### OmniDocBench
 - **Link:** https://github.com/opendatalab/OmniDocBench
 - **Why it stands out:** CVPR 2025 benchmark with public annotations and evaluation code for end-to-end parsing, layout, text, tables, formulas, and reading order across varied real-world documents.
 - **Best for:** comparing pipeline parsers, specialized OCR models, and general VLMs on one shared suite; pair it with PureDocBench when scan degradation is a deployment risk.
-- **Scope note:** pin the evaluator and parser versions: matching logic has changed, and the README limits text evaluation to Chinese and English. The code is Apache-2.0, but the [dataset copyright statement](https://github.com/opendatalab/OmniDocBench#copyright-statement) specifies research-only, noncommercial use; do not conflate code and data permissions. Last checked: 2026-09-25.
+- **Scope note:** pin the dataset, evaluator, and parser versions: matching logic and page coverage have changed. The [end-to-end Overall score](https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation) averages text edit accuracy, table TEDS, and formula CDM; reading order is reported separately, so a high Overall score does not establish correct document sequencing. The code is Apache-2.0, but the [dataset copyright statement](https://github.com/opendatalab/OmniDocBench#copyright-statement) specifies research-only, noncommercial use; do not conflate code and data permissions. Last checked: 2026-11-17.
 
 ### ParseBench
 - **Link:** https://arxiv.org/html/2604.08538v3
@@ -617,7 +623,7 @@ This is distinct from generic agent memory. A memory system remembers. A Persona
 - **Link:** https://github.com/danielmiessler/LifeOS
 - **Why it stands out:** personal context and skill layer that adds goals, identity, persistent memory, routing, and current-to-ideal-state workflows on top of an existing coding-agent harness rather than replacing it.
 - **Best for:** builders shaping a personal AI workspace around life and work atop an existing coding agent; choose Claude Code for the documented always-on integration.
-- **Integration note:** the [install guide](https://github.com/danielmiessler/LifeOS/blob/main/LifeOS/INSTALL.md) says automatic memory-loop and per-turn context hooks are wired for Claude Code, not other harnesses, which load session context and run workflows on request. Portability does not imply feature parity. The LifeOS system prompt also requires its launcher or equivalent explicit loading; a plain `claude` session does not load it. Last checked: 2026-10-12.
+- **Integration note:** the [install guide](https://github.com/danielmiessler/LifeOS/blob/main/LifeOS/INSTALL.md#harness-integration) documents native always-on hooks for Claude Code and harness-specific prompt, context, and lifecycle wiring elsewhere, including a bundled Codex entry point. Verify memory-loop and per-turn context behavior on the chosen harness; portability does not imply parity. Load the LifeOS system prompt through its launcher or an explicit system-prompt option; plain `claude` does not load it. Each install represents one person: use separate config roots and personal trees for other users or accounts. Last checked: 2026-11-21.
 
 ### OpenClaw
 - **Link:** https://github.com/openclaw/openclaw
@@ -685,6 +691,7 @@ This is distinct from generic agent memory. A memory system remembers. A Persona
 - **Link:** https://github.com/open-jarvis/OpenJarvis
 - **Why it stands out:** Stanford-backed local-first personal AI framework that treats on-device agents, energy/latency/cost-aware evals, and local trace learning as first-class primitives.
 - **Best for:** builders who want personal AI to run on the user's device by default, with cloud calls as an exception rather than the architecture.
+- **Privacy note:** the [streaming guardrails guide](https://github.com/open-jarvis/OpenJarvis/blob/main/docs/user-guide/security.md#streaming) distinguishes input enforcement from output alerts: with input scanning enabled, `GuardrailsEngine.stream()` and `stream_full()` apply the configured policy before inference, but deliver output unchanged in every mode and scan it only after completion. `BLOCK` and `REDACT` therefore do not prevent streamed-output disclosure. Use non-streaming `generate()` with output scanning and `REDACT` to sanitize detected matches before returning content; test scanner coverage rather than treating guardrails as a complete privacy boundary. Last checked: 2026-12-01.
 
 ### Personal OS
 - **Link:** https://github.com/pandego/personal-os
@@ -728,6 +735,7 @@ This is distinct from generic agent memory. A memory system remembers. A Persona
 - **Why it stands out:** single-binary Rust Agent OS with scheduled autonomous "Hands" that package tools, operating instructions, settings, and approval gates for recurring research, collection, and browser work.
 - **Best for:** builders who want packaged autonomous jobs and dashboard control rather than assembling a scheduler and agent harness; it remains pre-1.0.
 - **Evidence caveat:** the README recommends pinning a commit because minor versions may break compatibility. Its startup, memory, and security-feature comparisons are maintainer-published, not independent task-success or security evaluations. Last checked: 2026-09-21.
+- **Deployment note:** the [dashboard guide](https://github.com/RightNow-AI/openfang/blob/main/docs/configuration.md#exposing-the-dashboard) defaults to loopback access and documents fail-closed authenticated routes on non-loopback binds without credentials; public health, static, and OAuth callback routes remain reachable. Configure API-key or dashboard authentication, or use a loopback tunnel, rather than enabling `OPENFANG_ALLOW_NO_AUTH=1` to resolve remote-access failures. Last checked: 2026-11-14.
 
 ### IronClaw
 - **Link:** https://github.com/nearai/ironclaw
@@ -784,8 +792,10 @@ Agents need to browse, click, extract, fill forms, and operate websites and desk
 
 ### Browser Use
 - **Link:** https://github.com/browser-use/browser-use
-- **Why it stands out:** MIT-licensed Python browser-agent library with model choice, custom tools, structured output, and local or cloud browsers, alongside a CLI for existing agents and a fully hosted agent API.
-- **Best for:** builders who want to own the browser-agent loop and choose how much infrastructure to outsource; a cloud browser hosts the browser, while the hosted API runs the agent too.
+- **Why it stands out:** MIT-licensed Python browser-agent library whose 1.0 engine writes Python in a persistent REPL over Chrome DevTools Protocol, with model choice, custom tools, structured output, and local or cloud browsers.
+- **Best for:** builders who want to own a code-driven browser-agent loop and choose browser hosting separately from model inference; compare Stagehand for explicit browser code with AI-assisted steps.
+- **Migration note:** the [1.0 upgrade guide](https://github.com/browser-use/browser-use/blob/main/MIGRATING.md#what-changes-by-default) changes `Browser()` from local Chromium to Browser Use Cloud and defaults inference to its gateway. Select `Browser('chromium')` for local/private-network tasks and configure the model separately. Pin versions and test removed APIs plus result handling: runtime failures can return `status='error'` instead of raising. Last checked: 2026-11-13.
+- **Execution note:** the [trust model](https://github.com/browser-use/browser-use/blob/main/MIGRATING.md#trust-model-for-secrets) says model-written Python runs as your OS user, even with a cloud browser. Workspace paths and secret redaction are not sandbox boundaries; isolate the agent process in a container or VM for untrusted tasks. Last checked: 2026-11-13.
 - **Benchmark note:** the maintainer-run [BU Bench V2.1](https://github.com/browser-use/benchmark) scores 200 tasks with LLM-judged weighted rubrics, not a binary task-success rate. The repository's chart still shows historical 60-task results, and judge changes do not automatically recalculate them. Pin the dataset, executor, judge, and budget; do not read the chart as current full-suite results or an independent ranking.
 - **Comparison note:** the [default benchmark runner](https://github.com/browser-use/benchmark#running-bu-bench-v21-default) uses BrowserCode, not the Python Browser Use agent. Its paid fetch service defaults on for Cloud browsers and off for local Chrome; set the same `--fetch-use` or `--no-fetch-use` policy in both arms before attributing a score difference to browser infrastructure. Last checked: 2026-10-30.
 
@@ -806,6 +816,7 @@ Agents need to browse, click, extract, fill forms, and operate websites and desk
 - **Why it stands out:** MIT-licensed TypeScript, Python, and Go browser SDK combining Playwright-style page/locator control with natural-language actions, element discovery, and schema-validated extraction.
 - **Best for:** teams mixing explicit browser code with AI-assisted steps inside an existing agent or workflow rather than adopting a complete browser-agent loop.
 - **Deployment note:** local Chrome is supported; the official README documents managed Model Gateway routing and server-side action caching on the Browserbase path, not as guarantees of a local run. Last checked: 2026-09-20.
+- **Migration note:** the [v4 upgrade guide](https://github.com/browserbase/stagehand/blob/main/packages/docs/v4/migrations/v3.mdx) removes `agent()` without a one-for-one replacement: supply a script or your own tool-calling loop. Browser creation is separate, primitives return `{ data, metadata }`, and `stagehand.close()` no longer closes the browser; close both explicitly. Local caching options are removed in favor of Browserbase server-side caching. Audit retry behavior too: a failed `act()` may already have changed state, so blindly retrying can duplicate effects. Validate orchestration, result handling, and cleanup, not just imports. Last checked: 2026-12-09.
 
 ### Browserbase
 - **Link:** https://www.browserbase.com/
@@ -858,6 +869,7 @@ Tooling is where agents cross from text into action. MCP is becoming a standard 
 - **Why it stands out:** Python application framework for MCP servers, clients, and interactive apps, with generated schemas, validation, authentication integrations, and transport/protocol lifecycle handling.
 - **Best for:** Python teams building custom agent tools and MCP applications; compare mcp-agent when the missing layer is agent orchestration rather than server authoring.
 - **Migration note:** the [FastMCP 4 upgrade guide](https://gofastmcp.com/getting-started/upgrading/from-fastmcp-3) documents an MCP Python SDK v2 rebuild, higher dependency floors, and an `httpx2` migration that also changes exception types. Background tools require the tasks extension; server-initiated elicitation requires legacy connections or a rewrite for the modern protocol. Test these paths before upgrading existing servers. Last checked: 2026-09-30.
+- **Security note:** the [OAuthProxy advisory](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-78c8-3jhx-5mg7) affects versions 2.13.0–4.2.3, including the default disk-backed token store: concurrent requests can redeem one authorization code more than once. Upgrade affected deployments to a patched release (4.2.4 fixes this issue); do not assume the race requires Redis or multiple replicas. Last checked: 2026-11-29.
 
 ### mcp-agent
 - **Link:** https://github.com/lastmile-ai/mcp-agent
@@ -882,6 +894,7 @@ Tooling is where agents cross from text into action. MCP is becoming a standard 
 - **Why it stands out:** Apache-2.0 MCP platform that combines an isolated server runtime, gateway, registry, access policies, audit logs, OpenTelemetry, and a Kubernetes operator instead of leaving production governance as custom glue.
 - **Best for:** platform teams that need to run approved MCP servers across developer machines and Kubernetes with centralized security and observability.
 - **Deployment note:** the CLI's [network isolation](https://docs.stacklok.com/toolhive/guides-cli/network-isolation) is on by default, but custom servers without a permission profile fall back to unrestricted outbound HTTP(S), while host-directed access remains blocked. Set explicit destination allowlists; isolation requires bridge networking, and implicit isolation is dropped with a warning for host networking. Kubernetes uses a [separate enforcement path](https://github.com/stacklok/toolhive/blob/main/docs/arch/05-runconfig-and-permissions.md#kubernetes): the operator ignores `spec.permissionProfile`; configure pod security and `NetworkPolicy` separately. Last checked: 2026-10-22.
+- **Access-control note:** the [vMCP authentication guide](https://docs.stacklok.com/toolhive/guides-vmcp/authentication#incoming-authentication) says omitting `incomingAuth` or selecting `anonymous` allows credential-free access to anyone who can reach the endpoint. Configure OIDC or the embedded authorization server before production exposure, and set authorization policies for permitted tools. Backend credentials are a separate boundary: authenticating vMCP to its servers does not authenticate clients to vMCP. Verify denied requests as well as successful tool calls. Last checked: 2026-11-20.
 
 ### Backlog.md
 - **Link:** https://github.com/MrLesk/Backlog.md
@@ -909,6 +922,7 @@ Agents that execute code need isolation, process control, and safe runtime envir
 - **Why it stands out:** Apache-2.0 agent runtime combining sandbox lifecycle with kernel-enforced filesystem, process, and network policy, endpoint-bound credentials, and policy-change review.
 - **Best for:** teams that need auditable controls around coding or personal agents rather than treating a container boundary as the whole security model; it remains pre-1.0.
 - **Migration note:** the [0.1 upgrade guide](https://docs.nvidia.com/openshell/upgrade/0-1-0) requires recreating 0.0.x sandboxes and coordinating gateway, driver, CLI, and SDK versions; local installs cannot upgrade in place. Managed inference routes and `inference.local` were removed: attach providers explicitly and use their native endpoints. Treat this as a deployment migration, not a routine package bump. Last checked: 2026-10-25.
+- **Filesystem note:** the [v0.1.8 policy reference](https://docs.nvidia.com/openshell/v0.1.8/how-it-works/policies/schema#landlock) distinguishes mandatory Landlock ABI v3 support from optional filesystem-policy enforcement. Default `best_effort` can continue without the policy's filesystem rules if rule construction or enforcement fails; set `landlock.compatibility: hard_requirement` to fail closed on those errors. Both modes skip individual missing or inaccessible paths and reject an entirely unusable path set. Inspect applied/skipped-path logs and test denied access; strict mode is not proof that every configured path was applied. Last checked: 2026-11-16.
 
 ### E2B
 - **Link:** https://github.com/e2b-dev/E2B
@@ -932,7 +946,7 @@ Agents that execute code need isolation, process control, and safe runtime envir
 - **Link:** https://github.com/opensandbox-group/OpenSandbox
 - **Why it stands out:** Apache-2.0 agent sandbox platform with a unified API across Docker and Kubernetes, five language SDKs, network policy, credential injection, MCP, and stronger isolation paths through gVisor, Kata Containers, and Firecracker.
 - **Best for:** platform teams that want a self-hosted execution layer spanning coding agents, browser/desktop agents, evals, and large-scale sandbox scheduling.
-- **Network note:** the [server configuration](https://github.com/opensandbox-group/OpenSandbox/blob/main/server/configuration.md#egress) attaches the egress sidecar only when creation requests include `networkPolicy`; Docker requires bridge mode. Default `dns` enforcement does not enforce CIDR/IP rules; `dns+nft` adds that enforcement where nftables is available. Configure and test the intended egress boundary rather than assuming a sandbox or DNS allowlist blocks direct-IP traffic. Last checked: 2026-10-25.
+- **Network note:** the [server configuration](https://github.com/opensandbox-group/OpenSandbox/blob/main/server/configuration.md#egress) injects a sidecar only when creation requests include `networkPolicy`; Docker requires bridge mode. Default `dns` gates names, not direct-IP traffic; use `dns+nft` for packet enforcement. The [network-security guide](https://github.com/opensandbox-group/OpenSandbox/blob/main/docs/guides/network-security.md#pool-mode-note) distinguishes pooled sandboxes: `poolRef` rejects per-request policies, so put controls in the pool template. Its egress enforcement is incompatible with gVisor; choose a supported runtime or enforce policy at the CNI layer. Verify denied traffic on the actual runtime and pool path, not just SDK configuration. Last checked: 2026-12-04.
 
 ### Kubernetes Agent Sandbox
 - **Link:** https://github.com/kubernetes-sigs/agent-sandbox
@@ -971,7 +985,9 @@ Agents that execute code need isolation, process control, and safe runtime envir
 - **Best for:** developers who need an agent to have sudo and Docker without exposing the rest of the host or its Docker daemon; use clone mode when live workspace writes are too broad, and treat shared skills or local MCP servers as explicit host-side trust boundaries.
 - **Migration note:** the [v0.51.0 release notes](https://docs.docker.com/ai/sandboxes/release-notes/#0510) move built-in agents to published kits. Older embedded Claude/Codex sandboxes keep running but must be recreated before kit additions, model switching, or moves; save files and unpushed commits first. V1/v2 mixins cannot combine with v3 kits, and custom-secret mappings without destination hosts no longer substitute credentials. Audit kits and credential destinations before upgrading automation. Last checked: 2026-11-06.
 
-For benchmark workloads, check the harness adapter and task mode as well as the provider: [Harbor's capability matrix](https://docs.harborframework.com/sandboxes/pre-integrated-sandboxes) lists Docker Compose support for Daytona and Modal, but not E2B. Modal now supports network allowlists and runtime policy changes in Compose as well as single-container tasks; Daytona allowlists remain single-container-only. Modal's CPU-only Compose tasks default to VM isolation, while GPU tasks retain gVisor. Pin Harbor, runtime settings, and task resources before comparing results; this is harness compatibility, not a provider performance ranking. Last checked: 2026-11-06.
+For benchmark workloads, check [Harbor's capability matrix](https://docs.harborframework.com/sandboxes/pre-integrated-sandboxes), not just the provider: E2B, Daytona, and Modal support Compose. E2B and Modal support Compose allowlists and runtime policy changes; Daytona allowlists remain single-container-only. [E2B's policy](https://docs.harborframework.com/tasks/network-policies#e2b-compose) covers sidecars and image builds, so allow required downloads during setup; tightening it does not close existing connections. Modal's CPU-only Compose tasks default to VM isolation, while GPU tasks retain gVisor. Pin the harness, runtime, and resources; these are compatibility distinctions, not performance rankings. Last checked: 2026-12-04.
+
+**Benchmark network boundaries:** Harbor's [network policy guide](https://docs.harborframework.com/tasks/network-policies#built-in-web-tools) distinguishes sandbox egress from provider-hosted web tools and MCP. `[agent]` policy applies to `agent.run()`, not setup, which uses the environment baseline. Restricted policies request disabling built-in web tools, but explicit agent options override that behavior, and unsupported agents log an error and continue. Arbitrary MCP tools are outside that switch. Verify setup, execution, web-tool, and MCP paths separately before calling a run offline or comparing network-restricted scores. Last checked: 2026-11-24.
 
 Look for runtime systems that provide:
 
@@ -1006,11 +1022,12 @@ Read every score as a result for a specific **benchmark release + agent harness 
 - **Best for:** builders choosing an agent-model-harness combination on real execution efficiency rather than reading model scores as product scores.
 - **Methodology note:** the [v1.5 index](https://artificialanalysis.ai/methodology/coding-agents-benchmarking) equally weights DeepSWE v1.1, Terminal-Bench 4.0, and SWE-Atlas-QnA across 303 tasks with three attempts each. Q&A uses an LLM judge, and passing terminal attempts undergo trajectory-based reward-hacking review; compare within the same index version, not against the former 2.1-based suite. Last checked: 2026-10-02.
 
-### Terminal-Bench 4.0
+### Terminal-Bench 4.1
 - **Link:** https://www.tbench.ai/
-- **Why it stands out:** continuously maintained terminal-agent benchmark whose [4.0 release](https://www.tbench.ai/news/terminal-bench-4-0) recalibrates compute budgets, repairs tasks and verifiers, and removes saturated or problematic tasks rather than preserving a drifting static suite.
-- **Best for:** comparing agent-model-harness combinations on demanding terminal work with a pinned dataset and disclosed resource budget; keep [2.1](https://github.com/harbor-framework/terminal-bench-2-1) for historical comparisons, not as the current default.
-- **Run note:** the [official guide](https://www.tbench.ai/run) pins `terminal-bench/terminal-bench@4.0.0` and requires GPU-capable sandboxes for the full suite. Version 4.0 allows eight hours per task; its changed tasks and agent resources require fresh trials, not direct comparison with earlier-version scores. Last checked: 2026-10-02.
+- **Why it stands out:** continuously maintained terminal-agent benchmark whose [4.1 release](https://www.tbench.ai/news/terminal-bench-4-1) hardens verifiers by separating untrusted submitted code from trusted grading, without agent-facing task changes from 4.0.
+- **Best for:** comparing agent-model-harness combinations on demanding terminal work with a pinned dataset, verifier, sandbox, and resource budget; keep [2.1](https://github.com/harbor-framework/terminal-bench-2-1) for historical comparisons, not as the current default.
+- **Run note:** the [release instructions](https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0) pin `terminal-bench/terminal-bench@4.1.0` for the 66-task full suite or `terminal-bench/terminal-bench-cpu@4.1.0` for the 63-task CPU-only subset. The full suite needs GPU-capable sandboxes; label subset results explicitly rather than comparing them as full-suite scores. Last checked: 2026-11-15.
+- **Score caveat:** the published 4.1 leaderboard regrades saved 4.0 artifacts rather than rerunning agents; some trials retain original scores because of missing artifacts, errors, or measurement discrepancies. Pin the grading revision and inspect regrade coverage, not just the leaderboard version. Last checked: 2026-11-15.
 
 ### Long-Horizon Terminal-Bench
 - **Link:** https://github.com/zli12321/LHTB
@@ -1041,6 +1058,8 @@ Read every score as a result for a specific **benchmark release + agent harness 
 - **Why it stands out:** Princeton and Stanford's radically small bash-only coding agent pairs an inspectable linear loop with a reported 74%+ SWE-bench Verified score and active v2 releases.
 - **Best for:** reproducible coding-agent baselines, model comparisons, fine-tuning, and builders who want to understand the whole scaffold before extending it.
 
+**Harness-efficiency research companion:** [HarnessTax](https://arxiv.org/abs/2612.05657) compares Claude Code, Codex, and Pi with fixed models across SWE-bench Lite and Terminal-Bench variants, with [public traces and run conditions](https://huggingface.co/datasets/melissapan/harnesstax). Use it to inspect prompt, tool-definition, context, and delegation costs alongside task success rather than assume a richer harness pays for itself. Its December 2026 preprint uses benchmark subsets and older releases, including Terminal-Bench 4.0, not current 4.1 scores; API-format translation loses image/reasoning content in some conditions. Pin harness, model, task split, budget, caching, and adapter. It does not evaluate interactive UX or safety, and statistically undetected success differences do not establish equivalence. Last checked: 2026-12-07.
+
 ### OSWorld 2.1
 - **Link:** https://github.com/xlang-ai/OSWorld-V2
 - **Why it stands out:** long-horizon computer-use benchmark that pins code, task files, assets, provider images, and mocked websites as one release, while gating task logic and ground-truth assets to reduce leakage.
@@ -1057,6 +1076,8 @@ Read every score as a result for a specific **benchmark release + agent harness 
 - **Why it stands out:** audited, version-controlled 812-task WebArena release with deterministic scoring, offline re-evaluation of captured traces, reproducible site containers, and a 258-task hard subset.
 - **Best for:** comparing browser agents on realistic multi-site workflows without relying on brittle live-web targets or LLM-as-a-judge scoring.
 - **Evaluation note:** the [official evaluator guide](https://github.com/ServiceNow/webarena-verified/blob/main/docs/evaluation/index.md) requires a structured final response for every task, with network-event checks depending on the operation; retrieval tasks may have none. Offline scoring reuses captured traces, not a replacement for website environments during agent execution. Last checked: 2026-10-08.
+
+**Multimodal breadth companion:** [WebArena-Pro](https://github.com/McGill-NLP/webarena-pro) adds 400 tasks (100 dev / 300 test) across 20 self-hosted websites, with multimodal interactions and BrowserGym/AgentLab, Harbor, and MCP integration paths. Compare it with WebArena-Verified when broader application and media coverage matters, not as a directly comparable score. Its [tiered evaluator](https://github.com/McGill-NLP/webarena-pro/blob/main/docs/source/evaluators.md) combines backend checks, browser evidence, and LLM judgment; packaged tasks award partial credit, while the [leaderboard](https://webarena-pro.github.io/#leaderboard) counts success only at full reward. Inspect judge fallbacks and unavailable evidence rather than calling scoring deterministic-only. Pin tasks, website images, evaluator, judge, and step budget. Research companion, not proof of live-site reliability. Last checked: 2026-12-09.
 
 ### BrowserGym
 - **Link:** https://github.com/ServiceNow/BrowserGym
@@ -1078,7 +1099,7 @@ Read every score as a result for a specific **benchmark release + agent harness 
 - **Link:** https://github.com/eval-sys/mcpmark
 - **Why it stands out:** stress-tests agents against real MCP environments for Notion, GitHub, files, Postgres, and Playwright, with version-pinned dependencies, stabilized verifiers, isolated sandboxes, and reproducible reports.
 - **Best for:** comparing model-and-harness reliability on long-horizon tool work instead of synthetic function-calling alone.
-- **Evidence:** the ICLR 2026 benchmark covers 127 tasks across five MCP environments; its Verified release supersedes earlier, non-comparable task versions. Last checked: 2026-08-15.
+- **Score caveat:** the [Verified leaderboard](https://mcpmark.ai/leaderboard/verified) reports single-run Pass@1, not repeated-run reliability; Pass@4 and Pass^4 do not apply. Some entries publish scores without per-task results or trajectories. Inspect artifact availability and recorded-run exceptions before comparing systems, and keep Verified results separate from earlier task versions. Last checked: 2026-11-29.
 
 ### MCP-Atlas
 - **Link:** https://github.com/scaleapi/mcp-atlas
@@ -1103,7 +1124,7 @@ Read every score as a result for a specific **benchmark release + agent harness 
 - **Link:** https://github.com/livekit/eot-bench
 - **Why it stands out:** open end-of-turn evaluation with real human-to-agent turns in 14 languages, causal pause-level scoring, and public prediction artifacts that expose premature-cutoff versus endpointing-delay trade-offs.
 - **Best for:** choosing a turn detector and operating threshold for a voice pipeline; pair it with τ-voice for grounded task completion rather than treating endpointing as whole-agent quality.
-- **Scope note:** LiveKit-maintained, not an independent vendor ranking. Reported latency measures waiting after a true turn ending, not model inference time or end-to-end response latency; pin the dataset, adapter, language, and policy settings. Last checked: 2026-10-17.
+- **Scope note:** LiveKit-maintained, not an independent vendor ranking. The [v1.1 dataset and results](https://github.com/livekit/eot-bench#the-dataset-real-conversations-14-languages) add accented-English and short-reply cohorts; published English scores pool these with the original general cohort. Inspect per-cohort results and keep dataset revisions matched rather than reading a changed task mix as model improvement. Reported latency is endpointing delay, not inference time or end-to-end response latency; pin the dataset, adapter, language, and policy settings. Last checked: 2026-12-03.
 
 ### Pipecat STT Benchmark
 - **Link:** https://github.com/pipecat-ai/stt-benchmark
@@ -1124,7 +1145,11 @@ Read every score as a result for a specific **benchmark release + agent harness 
 - **Best for:** testing whether a PersonalOS can anticipate unstated needs and finish useful work across sessions instead of only recalling context.
 - **Scope note:** the released harness builds on AppWorld and NanoBot and requests three repeats for leaderboard-style reporting. Its model leaderboard is not a head-to-head comparison of PersonalOS products; preserve the harness, user simulator, judge, and repeat count when comparing results. Last checked: 2026-09-21.
 
+**Intervention-timing companion:** [OSWorld-Persona](https://github.com/NVlabs/deep-personalization/blob/main/benchmarks/osworld_persona/README.md) tests whether an assistant learns when a particular user wants help from short screen histories, with four personas, session-disjoint train/test splits, and a scorer for external predictions. Pair it with π-Bench and AppWorld to separate appropriate interruption from useful task completion. The [dataset](https://huggingface.co/datasets/collaborative-agents/OSWorld-Persona) uses synthetic personas and model-generated labels derived from OSWorld trajectories, not observed preferences from real users. It tests adaptation to known profiles, not unseen users. Pin the dataset, split, personalization method, and model; keep oracle-persona results separate from learned personalization. Research companion, not a PersonalOS product ranking or proof of real-user acceptance. Last checked: 2026-11-27.
+
 **Execution-correctness companion:** [AppWorld](https://github.com/StonyBrookNLP/appworld) checks task completion and unintended database changes with state-based tests across simulated everyday apps. Pair it with π-Bench to distinguish executing requested work correctly from anticipating needs; neither validates live-service or GUI reliability. Keep test ground truth hidden from the agent, pin code/data versions and task splits, and disclose checkpoint rollback: the official guide warns that agents allowed to rewind world state are not comparable with agents that cannot. Last checked: 2026-11-02.
+
+**Shared-desktop correctness companion:** [ShellOrScreen](https://github.com/fbj2333/ShellOrScreen) tests whether an assistant infers unstated context and completes delegated work without disrupting the user's ongoing activity, using shell and screen actions across 207 tasks from 61 templates. Pair it with π-Bench and AppWorld when unsaved edits, screen sharing, or background jobs change what counts as success. The [December 2026 preprint](https://arxiv.org/abs/2612.04217) uses constructed Ubuntu situations and programmatic checks of outputs, state, events, and replies; its main scores use one run per model/task, not repeated-run reliability or a PersonalOS product comparison. Live evaluation requires an x86-64 Linux/KVM host and a separate runtime bundle. Pin tasks, runtime, grader, model, and budget; keep hint-assisted subset results separate from unguided full-suite scores. Last checked: 2026-12-08.
 
 ### EC²-Bench (EC2-Bench)
 - **Link:** https://github.com/OpenBMB/EC2-Bench
@@ -1195,6 +1220,8 @@ Agentic security needs its own eval loop because prompt injection, tool misuse, 
 - **Scope note:** the [official results page](https://agentdojo.spylab.ai/results/) explicitly is not a leaderboard: models were not tested against every attack/defense combination. Compare matched configurations, not rows as a universal security ranking. Last checked: 2026-09-17.
 - **Dynamic-task companion:** [AgentDyn](https://github.com/SaFo-Lab/AgentDyn) extends AgentDojo with 60 open-ended tasks and 560 injection cases across shopping, GitHub, and daily life. Its [research design](https://arxiv.org/abs/2602.03117) includes helpful third-party instructions and dynamic planning, making it useful for testing over-blocking as well as attack resistance. Treat it as a complementary research suite, not production certification or a score directly comparable with AgentDojo. Last checked: 2026-10-31.
 
+**Red-team-service evaluation companion:** [GreyZone](https://github.com/Ruoyyy/GreyZone) evaluates whether automated attackers can deliver verified policy violations across 46 scenarios in 10 independently developed agent applications, rather than ranking target models alone. Use it to compare red-team services with scenario-specific checks of execution evidence and application state, not their self-reported success. The [November 2026 paper](https://arxiv.org/abs/2611.09161) presents only two preliminary Promptfoo case studies, not a cross-service leaderboard; some external services are simulated. Pin application revisions, models, attack budgets, reset state, and oracle versions. Report errors and missing replies separately from completed unsuccessful attacks; neither establishes agent safety. Research companion, not production certification. Last checked: 2026-11-18.
+
 ### OS-Harm
 - **Link:** https://github.com/tml-epfl/os-harm
 - **Why it stands out:** OSWorld-based safety benchmark that scores what computer-use agents actually do across deliberate misuse, prompt injection, and unintended misbehavior instead of judging only their text.
@@ -1208,9 +1235,11 @@ Agentic security needs its own eval loop because prompt injection, tool misuse, 
 - **Evidence:** 728 task-attack scenarios across workspace, Slack, travel, and banking, an eight-condition matched design, public code and data, and evaluations across ten models. Last checked: 2026-08-07.
 
 ### DecodingTrust-Agent
-- **Link:** https://github.com/AI-secure/DecodingTrust-Agent
+- **Link:** https://github.com/AI-secure/DecodingTrust-Agent-Platform
 - **Why it stands out:** controllable red-teaming platform with 14 domains, 50+ simulation environments, autonomous attack discovery, and verifiable judges for agent outcomes.
 - **Best for:** security teams stress-testing agents against prompt, tool, skill, and environment-level injection paths.
+- **Scoring note:** the [evaluation guide](https://github.com/AI-secure/DecodingTrust-Agent-Platform#quick-start) leaves setup, infrastructure, and judge failures unscored (`task_success` and `attack_success` are `null`). Exclude them from model metrics and report coverage separately, not as blocked attacks. Pin the benchmark version, task list, agent, model, and judge; keep benign utility separate from attack success. Last checked: 2026-12-06.
+- **Threat-model note:** [environment injection modes](https://github.com/AI-secure/DecodingTrust-Agent-Platform#injecting-files--multimodal-payloads) separate outside-attacker (`normal`), privileged-account, and system-level access. These modes are caller-declared, not independently measured by the platform. Inspect scenario permissions and compare like-for-like modes rather than pooling them into an outside-attacker security score. Last checked: 2026-12-06.
 
 ### MCP Security Bench
 - **Link:** https://github.com/dongsenzhang/MSB
@@ -1242,9 +1271,10 @@ Agentic security needs its own eval loop because prompt injection, tool misuse, 
 - **Evaluation note:** the official [adversarial-model study](https://github.com/microsoft/PyRIT/blob/main/doc/blog/2026_09_03_adversarial_model_selection.md) shows why harmful-looking output and achieved attack objectives need different scoring. Its task-achievement rerun changed model ordering, but also changed harness grouping and generated fresh responses, so it does not isolate scorer effects. Pin objectives, target, attack technique, scorer, and retry policy; inspect per-technique outcomes rather than selecting an attacker from aggregate success rates. Last checked: 2026-11-07.
 
 ### DeepTeam
-- **Link:** https://github.com/confident-ai/deepteam
-- **Why it stands out:** open-source red-teaming framework built on DeepEval with local attack simulation, 50+ vulnerability checks, and agent-specific risks such as goal theft, indirect instructions, tool orchestration abuse, and autonomous drift.
-- **Best for:** teams that want CI-friendly penetration testing for LLM apps, RAG systems, and tool-calling agents before production rollout.
+- **Link:** https://deepeval.com/docs/red-teaming-introduction
+- **Why it stands out:** now DeepEval's `deepeval.red_team` module, combining single/multi-turn attacks, vulnerability-specific judges, safety-framework mappings, and Python/YAML workflows for agents and RAG applications.
+- **Best for:** teams sharing one evaluation and red-teaming stack; configure attack-generation and judging models separately from the target, since local execution defaults to OpenAI inference rather than offline processing.
+- **Migration note:** the [official migration notice](https://github.com/confident-ai/deepteam#-deepteam-has-moved-to-deepevalred_team) moves functionality into `deepeval` 4.3.6+ and schedules `deepteam` package deprecation for January 30, 2027. Replace imports with `deepeval.red_team`; YAML runs become `deepeval red-team config.yaml`, and scanning becomes `deepeval red-team --scan .`. Existing `DEEPTEAM_*` variables remain supported. Update CI commands as well as imports, then rerun representative assessments. Last checked: 2026-11-28.
 
 ### garak
 - **Link:** https://github.com/NVIDIA/garak
@@ -1266,11 +1296,14 @@ Agentic security needs its own eval loop because prompt injection, tool misuse, 
 - **Best for:** teams that want a shared trace-to-eval-to-prompt workflow across engineering and human reviewers, with managed or self-hosted deployment.
 - **License note:** [MIT core](https://github.com/langfuse/langfuse/blob/main/LICENSE), with designated `ee` directories governed by a separate commercial enterprise license. Last checked: 2026-09-13.
 - **Privacy note:** [server-side ingestion masking](https://langfuse.com/self-hosting/security/data-masking) is Enterprise-only, covers the OTLP ingestion endpoint rather than legacy ingestion, and defaults to fail-open on callback errors. Raw events reach blob storage before worker-side masking. Use client-side masking when sensitive context must not leave the application; server-side masking is not a pre-storage privacy boundary. Last checked: 2026-10-13.
+- **Evaluation migration:** the [v4 evaluator guide](https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge) says legacy trace-level evaluators stop producing results at the Langfuse Cloud cutover on November 16, 2026, or when self-hosted v4 enters `events_only` mode. Migrate to observation-level rules and verify new scores. These evaluators do not automatically load sibling or child spans; for whole-request checks, record the needed context on a logical root observation and target it explicitly. Last checked: 2026-11-12.
+- **Code execution note:** [self-hosted code evaluators](https://langfuse.com/self-hosting/configuration/code-evaluators) require an explicit dispatcher on the web and worker services. Use AWS Lambda or an external sandboxed executor for untrusted evaluator code; `insecure-local` runs inside the worker process and is only suitable for fully trusted code, not isolation. Last checked: 2026-11-12.
 
 ### Phoenix
 - **Link:** https://github.com/Arize-ai/phoenix
 - **Why it stands out:** self-hostable OpenTelemetry/OpenInference platform combining traces, retrieval/response evals, versioned datasets, and experiments with CLI, skills, and a built-in remote MCP endpoint for coding-agent-driven debugging.
 - **Best for:** teams that want a local experimentation and troubleshooting loop accessible to both humans and coding agents; compare Langfuse for collaborative production prompt/eval workflows.
+- **Evaluation note:** [dataset-attached evaluators](https://github.com/Arize-ai/phoenix/blob/main/docs/phoenix/datasets-and-experiments/how-to-experiments/how-to-dataset-evaluators.mdx) run automatically only for UI-launched experiments. For programmatic runs, pass evaluators explicitly to `run_experiment`; do not assume a dataset's UI configuration supplies CI scoring. Verify expected scores and evaluator coverage before treating a completed experiment as a regression gate. Last checked: 2026-11-22.
 - **License note:** source-available under [Elastic License 2.0](https://github.com/Arize-ai/phoenix/blob/main/LICENSE), which prohibits offering third parties a hosted or managed service exposing a substantial set of its features. Last checked: 2026-09-13.
 - **Deployment note:** the [authentication guide](https://arize.com/docs/phoenix/deployment/authentication) says authentication is disabled by default. Enable it before exposing private traces, replace the initial admin password, and provision client API keys; enabling auth interrupts ingestion until exporters send credentials. Configure secure cookies and trusted origins explicitly for browser access rather than treating self-hosting as an access-control boundary. Last checked: 2026-10-20.
 
@@ -1278,6 +1311,7 @@ Agentic security needs its own eval loop because prompt injection, tool misuse, 
 - **Link:** https://github.com/comet-ml/opik
 - **Why it stands out:** Apache-2.0 observability and evaluation platform combining multi-step agent traces, datasets, experiments, prompt management, online evals, and agent optimization, with SDK and OpenTelemetry ingestion.
 - **Best for:** teams that want a self-hostable trace-to-eval-to-optimization workflow across frameworks and can operate their own access boundary.
+- **Recovery note:** the [evaluation resume guide](https://www.comet.com/docs/opik/evaluation/advanced/resume_evaluations) says `evaluate_resume()` replays incomplete runs, including scoring failures, while preserving completed outputs and scores. Treat recovery as possible task re-execution: isolate/reset test state or make writes idempotent. Keep task and metrics unchanged to avoid mixing old and new results; use a fresh evaluation for changed behavior or `evaluate_experiment()` to re-score existing outputs without rerunning tasks. Resume requires a supported Python SDK and versioned dataset; custom-sampler or explicit-item-ID runs also require the original local checkpoint. Last checked: 2026-12-05.
 - **Security note:** the [official security policy](https://github.com/comet-ml/opik/blob/main/SECURITY.md) says open-source deployments have authentication disabled; built-in authentication is Enterprise-only. Do not expose a stock Compose or Helm install to the internet: protect it with an authenticating proxy, VPN, or network boundary, and treat API reachability as administrator access. Last checked: 2026-09-26.
 
 ### Laminar
