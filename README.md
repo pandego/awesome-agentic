@@ -1151,6 +1151,12 @@ Read every score as a result for a specific **benchmark release + agent harness 
 
 **Shared-desktop correctness companion:** [ShellOrScreen](https://github.com/fbj2333/ShellOrScreen) tests whether an assistant infers unstated context and completes delegated work without disrupting the user's ongoing activity, using shell and screen actions across 207 tasks from 61 templates. Pair it with π-Bench and AppWorld when unsaved edits, screen sharing, or background jobs change what counts as success. The [December 2026 preprint](https://arxiv.org/abs/2612.04217) uses constructed Ubuntu situations and programmatic checks of outputs, state, events, and replies; its main scores use one run per model/task, not repeated-run reliability or a PersonalOS product comparison. Live evaluation requires an x86-64 Linux/KVM host and a separate runtime bundle. Pin tasks, runtime, grader, model, and budget; keep hint-assisted subset results separate from unguided full-suite scores. Last checked: 2026-12-08.
 
+### EC²-Bench (EC2-Bench)
+- **Link:** https://github.com/OpenBMB/EC2-Bench
+- **Why it stands out:** evaluates long-horizon edge-cloud agent collaboration on 128 executable digital-workspace tasks, jointly measuring task performance, cloud cost, and privacy exposure; 100 tasks include privacy annotations.
+- **Best for:** builders comparing when and how an on-device agent should consult a cloud model, without treating lower cloud cost as evidence of lower privacy exposure.
+- **Evidence:** the [paper](https://arxiv.org/abs/2610.17816) and [project page](https://passionate11.github.io/ec2-bench-project-page/) compare query routing, per-step routing, edge-controlled delegation, and edge-controlled advisory under a shared evaluation setup. Last checked: 2026-11-11.
+
 Evaluation axes for coding agents:
 
 - task completion rate
